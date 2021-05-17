@@ -37,18 +37,21 @@ Create the FSS(File Storage System) to automate the process of updating files lo
 FCS Enginer, to ensure that the new persistent docker is created and trace logs are maintained to do the trail back.
 
 #7 Diagrammatic representation of #1-#6
+![Diagrammatic Representation Steps 1 to 6](C:\Users\Administrator\Desktop\Diagram.png)
 
 
-
-
-
-
-
-
-
-
-
-
+Step 1: Client Application
+Step 2: URL Redirect Prompt
+Step 3: Prod Server (Bidirectional with step 2)
+Step 4: Web Services for GeoCoding API (bidirectional with Prod Server)
+Step 5: File Storage System Engine(bidirectional with GeoCoding API)
+Step 6: Return parameter for CMNTY_HLTH_SERV_AREA_CODE
+Step 7: Test Server taking inputs from Prod bidirectional
+Step 8: The last step is in sync with all above steps.
+a.	Authorization
+b.	Authentication
+c.	Accuracy and Control
+d.	Audit
  
 
 #8 
