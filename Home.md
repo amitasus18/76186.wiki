@@ -15,6 +15,24 @@ b.	Bind the DNS entry or/and parralely write a rule in the firewall or NGFW(Next
 
 #3. 
 Write Web Services for GeoCoding API for generating the CMNTY_HLTH_SERV_AREA_CODE
+
+function rCMNTY_Code(platform) {
+        var geo_coder = platform.getGeocodingService();  
+    var pro = coord.lati + ',' + coord.long;
+        var rGeocodingParameters = {
+        pro: pro,
+        mode: 'retrieveAddresses',
+        maxresults: '2',            
+        additionaldata: 'IncludeShapeLevel,country'      
+    };
+
+    geocoder.rCMNTY_Code (
+        rGeocodingParameters,
+        onSuccess,
+        onError
+    );
+}
+
 #4. 
 Ensure the Standard protocol for writing the NPM Test code as per following steps:
 a) Create a directory in your package root.
