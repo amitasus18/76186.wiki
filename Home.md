@@ -16,6 +16,7 @@ b.	Bind the DNS entry or/and parralely write a rule in the firewall or NGFW(Next
 #3. 
 Write Web Services for GeoCoding API for generating the CMNTY_HLTH_SERV_AREA_CODE
 
+
 function rCMNTY_Code(platform) {
         var geo_coder = platform.getGeocodingService();  
     var pro = coord.lati + ',' + coord.long;
